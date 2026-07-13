@@ -1,0 +1,4 @@
+Message "MistPulse START"
+Open "C:\Mach3\MistPulse.flag" For Output As #1
+Print #1, "1"
+Close #1

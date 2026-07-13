@@ -1,0 +1,9 @@
+bin/
+obj/
+*.user
+*.suo
+*.sdf
+*.opensdf
+*.VC.db
+*.ipch
+.vs/

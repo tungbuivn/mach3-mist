@@ -1,0 +1,5 @@
+Message "MistPulse STOP"
+Open "C:\Mach3\MistPulse.flag" For Output As #1
+Print #1, "0"
+Close #1
+DoOEMButton(227)
