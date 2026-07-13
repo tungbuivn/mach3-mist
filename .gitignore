@@ -1,6 +1,8 @@
+bin/
+obj/
 dist/
 *.zip
-
+dist-gh-auth*.txt
 *.user
 *.suo
 *.sdf
