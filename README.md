@@ -13,6 +13,16 @@ deploy.bat
 
 Đóng Mach3 trước khi deploy nếu DLL đang bị khóa.
 
+## Tạo GitHub Release
+
+```bat
+release.bat
+release.bat v0.1.0
+release.bat v1.2.3 -nobuild
+```
+
+Cần đã `gh auth login`. Zip nằm ở `dist\MistPulse-vX.Y.Z.zip`.
+
 ## Cấu hình
 
 Config Plugins → MistPulse → **CONFIG**, hoặc sửa `C:\Mach3\MistPulse.ini`:
